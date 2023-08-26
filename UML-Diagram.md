@@ -44,6 +44,10 @@
 ## Order Management
 ![order man](https://github.com/Deadlegend1321/Bazaar/assets/51445048/72d074dd-7675-4761-87b3-ac8aafab113a)
 
+## Checkout
+![check mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/602756b1-c511-412b-bea6-530184cf9446)
+
+
 
 
 
