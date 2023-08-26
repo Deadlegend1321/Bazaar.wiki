@@ -37,6 +37,10 @@
 # Category Module
 ![cat mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/86dcccba-9004-418c-a29a-d5a713f8e739)
 
+## Category New
+![cat new](https://github.com/Deadlegend1321/Bazaar/assets/51445048/16d63e50-2bad-4e54-b43b-9996de77e72a)
+
+
 
 
 
