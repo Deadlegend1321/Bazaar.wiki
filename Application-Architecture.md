@@ -25,6 +25,10 @@
 # Address List
 ![address app arch](https://github.com/Deadlegend1321/Bazaar/assets/51445048/3cab96a9-caf9-46b5-9e12-078cc1295c85)
 
+# Order Manangement
+![order app arch](https://github.com/Deadlegend1321/Bazaar/assets/51445048/f8d67fbc-0eb1-422b-af3e-e2f8b2425abc)
+
+
 
 
 
