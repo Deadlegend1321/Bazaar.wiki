@@ -13,6 +13,10 @@
 ## Update User Enabled Status
 ![user enable](https://github.com/Deadlegend1321/Bazaar/assets/51445048/2eed7e79-759b-4afe-afcc-c1e173009e93)
 
+## User Photos Upload
+![user photo](https://github.com/Deadlegend1321/Bazaar/assets/51445048/7b1fc47a-7ee6-438e-ba40-ea586b50f5f4)
+
+
 
 
 
