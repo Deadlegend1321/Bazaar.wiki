@@ -28,6 +28,10 @@
 ## Export Users to PDF
 ![user pdf](https://github.com/Deadlegend1321/Bazaar/assets/51445048/43e0ffe2-9f91-4cbf-96b9-cc795bcf571f)
 
+## User Authentication
+![user auth](https://github.com/Deadlegend1321/Bazaar/assets/51445048/dc61520b-ca78-4ecf-8885-dc1e288facca)
+
+
 
 
 
