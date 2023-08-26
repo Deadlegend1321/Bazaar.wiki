@@ -85,6 +85,11 @@
 ![cs](https://github.com/Deadlegend1321/Bazaar/assets/51445048/ed17984a-2999-4a1b-8677-92d8d8da17f7)
 ![cs](https://github.com/Deadlegend1321/Bazaar/assets/51445048/3792e51b-3df0-4090-bac8-3c2479560925)
 
+# Customer Registration
+![cust reg](https://github.com/Deadlegend1321/Bazaar/assets/51445048/36cf7380-1aa9-497b-af52-f4f0cfe3ac94)
+
+
+
 
 
 
