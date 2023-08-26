@@ -73,6 +73,10 @@
 # Settings Module
 ![set mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/26aac5a6-a9db-493f-9337-7ee6806b343d)
 
+## Manage Settings
+![manage settings](https://github.com/Deadlegend1321/Bazaar/assets/51445048/fa24d944-d88a-4671-a3ca-9c1122000313)
+
+
 
 
 
