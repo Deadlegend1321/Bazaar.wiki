@@ -108,6 +108,10 @@
 ## Update Customer's Details
 ![cust up](https://github.com/Deadlegend1321/Bazaar/assets/51445048/70165be3-8d1b-424d-b9f5-8e5ce90e99c4)
 
+## Forgot Password
+![forg pass](https://github.com/Deadlegend1321/Bazaar/assets/51445048/bf5b09da-272b-4648-a4f3-7ce073efbbb2)
+
+
 
 
 
