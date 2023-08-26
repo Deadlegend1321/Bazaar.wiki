@@ -22,6 +22,10 @@
 # Cart
 ![cart app arch](https://github.com/Deadlegend1321/Bazaar/assets/51445048/001d745d-db6b-4091-87a8-4f7d1298b418)
 
+# Address List
+![address app arch](https://github.com/Deadlegend1321/Bazaar/assets/51445048/3cab96a9-caf9-46b5-9e12-078cc1295c85)
+
+
 
 
 
