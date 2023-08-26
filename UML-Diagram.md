@@ -38,6 +38,10 @@
 ## Cart
 ![cart](https://github.com/Deadlegend1321/Bazaar/assets/51445048/56e34003-3ed0-4644-a4bf-b1ca7e01fa0a)
 
+## Shipping Rates
+![ship](https://github.com/Deadlegend1321/Bazaar/assets/51445048/35f36db5-738a-44c4-82ea-6c1f6e15e926)
+
+
 
 
 
