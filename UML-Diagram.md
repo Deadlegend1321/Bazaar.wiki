@@ -7,5 +7,9 @@
 ## User Authentication
 ![user auth](https://github.com/Deadlegend1321/Bazaar/assets/51445048/6bb866e1-8404-444f-a8d6-025e05d9bfc4)
 
+## Category
+![cat mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/c6cc5b31-ded4-4f4b-9c6c-cc41c1e8a5b6)
+
+
 
 
