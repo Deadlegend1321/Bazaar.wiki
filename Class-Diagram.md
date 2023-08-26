@@ -95,6 +95,10 @@
 ## Verify Customer
 ![ver acc](https://github.com/Deadlegend1321/Bazaar/assets/51445048/e8b34879-ee2c-48b7-84a7-b0ef5922764e)
 
+# Customer Management
+![cust man](https://github.com/Deadlegend1321/Bazaar/assets/51445048/556a89ac-fb8e-481c-8727-fc1b9695823b)
+
+
 
 
 
