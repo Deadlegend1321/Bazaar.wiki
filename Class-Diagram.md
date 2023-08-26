@@ -10,6 +10,10 @@
 ## User Delete
 ![user delete](https://github.com/Deadlegend1321/Bazaar/assets/51445048/de67a0f8-916f-431e-9ee6-c8c4c203f0b6)
 
+## Update User Enabled Status
+![user enable](https://github.com/Deadlegend1321/Bazaar/assets/51445048/2eed7e79-759b-4afe-afcc-c1e173009e93)
+
+
 
 
 
