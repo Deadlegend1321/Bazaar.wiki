@@ -25,6 +25,10 @@
 ## Settings
 ![set mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/a4d2b568-e789-44a2-80d7-6b5416e4e691)
 
+## Customer Registration
+![cust reg](https://github.com/Deadlegend1321/Bazaar/assets/51445048/3b512663-0afa-4c63-96a9-9e39c5b32471)
+
+
 
 
 
