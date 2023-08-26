@@ -156,6 +156,11 @@
 ## Update Settings
 ![up set](https://github.com/Deadlegend1321/Bazaar/assets/51445048/b0683c5b-0e05-4e2d-b8c2-6700af04113c)
 
+## Place Order with Cash On Delivery
+![cod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/324ef424-705c-49e4-b016-0b043c03d6d0)
+
+
+
 
 
 
