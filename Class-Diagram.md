@@ -46,6 +46,10 @@
 # Brand Module
 ![brand mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/ba888b76-f771-48c0-96bf-03a9caf79f17)
 
+## Check Uniqueness of Brand
+![brand uniq](https://github.com/Deadlegend1321/Bazaar/assets/51445048/307b918d-9614-480c-8b8a-7383361d907c)
+
+
 
 
 
