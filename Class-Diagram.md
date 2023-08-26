@@ -105,6 +105,10 @@
 ## Login with Google
 ![cust goog](https://github.com/Deadlegend1321/Bazaar/assets/51445048/7b6c4a1a-42f7-448c-a491-b960e9a81295)
 
+## Update Customer's Details
+![cust up](https://github.com/Deadlegend1321/Bazaar/assets/51445048/70165be3-8d1b-424d-b9f5-8e5ce90e99c4)
+
+
 
 
 
