@@ -22,6 +22,10 @@
 ## Export Users to CSV
 ![user csv](https://github.com/Deadlegend1321/Bazaar/assets/51445048/96abdb49-52cd-46d6-ab6b-99018e64da80)
 
+## Export Users to Excel
+![user xl](https://github.com/Deadlegend1321/Bazaar/assets/51445048/8ecd10bb-6e44-4a3c-a8cd-f7d308e42931)
+
+
 
 
 
