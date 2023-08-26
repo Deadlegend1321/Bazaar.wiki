@@ -114,6 +114,10 @@
 # Cart Module
 ![cart](https://github.com/Deadlegend1321/Bazaar/assets/51445048/b52fb5c0-01f3-4cfe-bd1c-70b3b989d13f)
 
+## Add to Cart
+![add to cart](https://github.com/Deadlegend1321/Bazaar/assets/51445048/52151e84-eda8-414e-b636-2c9c673a02b8)
+
+
 
 
 
