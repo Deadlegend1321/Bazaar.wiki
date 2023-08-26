@@ -19,6 +19,10 @@
 # Customer Registration
 ![cust app arch](https://github.com/Deadlegend1321/Bazaar/assets/51445048/dfe6d5fd-0518-41de-ae42-9b967b2f7560)
 
+# Cart
+![cart app arch](https://github.com/Deadlegend1321/Bazaar/assets/51445048/001d745d-db6b-4091-87a8-4f7d1298b418)
+
+
 
 
 
