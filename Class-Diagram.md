@@ -16,6 +16,10 @@
 ## User Photos Upload
 ![user photo](https://github.com/Deadlegend1321/Bazaar/assets/51445048/7b1fc47a-7ee6-438e-ba40-ea586b50f5f4)
 
+## Pagination for Users
+![user page](https://github.com/Deadlegend1321/Bazaar/assets/51445048/5cd1dceb-6554-419c-b267-e41d70d4e195)
+
+
 
 
 
