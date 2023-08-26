@@ -126,6 +126,10 @@
 ## Remove Product from Shopping Cart
 ![rem cart](https://github.com/Deadlegend1321/Bazaar/assets/51445048/6fc5c4a1-bcce-40e7-a730-d29bfff6bcb1)
 
+# Shipping Rates Module
+![ship](https://github.com/Deadlegend1321/Bazaar/assets/51445048/1ed91392-c78b-4168-9bac-c4035481bd7f)
+
+
 
 
 
