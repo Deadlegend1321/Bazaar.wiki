@@ -1,0 +1,11 @@
+# User
+![user app arch](https://github.com/Deadlegend1321/Bazaar/assets/51445048/ca51bf18-d4ee-462f-9738-4533a6f72111)
+
+# Category
+![cat app arch](https://github.com/Deadlegend1321/Bazaar/assets/51445048/dd983824-6297-4f13-86ef-6d4a9816a8ae)
+
+# Brand
+![brand app arch](https://github.com/Deadlegend1321/Bazaar/assets/51445048/a14d2d3e-051c-4af7-8458-4d444391f880)
+
+# Product
+![prod app arch](https://github.com/Deadlegend1321/Bazaar/assets/51445048/e7e4f184-a5fd-4c28-8ffa-587b449fe058)
