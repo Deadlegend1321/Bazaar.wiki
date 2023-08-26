@@ -137,6 +137,7 @@
 
 # Order Management Module
 ![order man](https://github.com/Deadlegend1321/Bazaar/assets/51445048/6cd02751-32be-43a0-a546-3673465d171b)
+![order man](https://github.com/Deadlegend1321/Bazaar/assets/51445048/cfb22052-30ab-43cf-88b6-60bd95566276)
 
 ## Order Listing
 ![order list](https://github.com/Deadlegend1321/Bazaar/assets/51445048/75d8560a-44cf-43fd-b4c9-7b095b52a9f5)
