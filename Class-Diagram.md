@@ -31,6 +31,10 @@
 ## User Authentication
 ![user auth](https://github.com/Deadlegend1321/Bazaar/assets/51445048/dc61520b-ca78-4ecf-8885-dc1e288facca)
 
+## Update Account Details
+![update acc](https://github.com/Deadlegend1321/Bazaar/assets/51445048/7728a24b-5234-4830-adab-e9bc585e17fa)
+
+
 
 
 
