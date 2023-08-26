@@ -129,6 +129,10 @@
 # Shipping Rates Module
 ![ship](https://github.com/Deadlegend1321/Bazaar/assets/51445048/1ed91392-c78b-4168-9bac-c4035481bd7f)
 
+# Address List Module
+![address](https://github.com/Deadlegend1321/Bazaar/assets/51445048/bbe2ae4b-5b18-4c53-9cd8-604694006669)
+
+
 
 
 
