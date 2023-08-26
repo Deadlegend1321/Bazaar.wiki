@@ -4,4 +4,8 @@
 ## Uniqueness of User's Email
 ![user email](https://github.com/Deadlegend1321/Bazaar/assets/51445048/c6ae63dc-0776-4a66-8ee2-34e332ae16f1)
 
+## User Update
+![user update](https://github.com/Deadlegend1321/Bazaar/assets/51445048/24617241-a5d5-4873-8f82-c49789764f6b)
+
+
 
