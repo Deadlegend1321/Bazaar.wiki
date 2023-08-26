@@ -70,6 +70,10 @@
 ## Products Search
 ![prod search](https://github.com/Deadlegend1321/Bazaar/assets/51445048/0771c6c4-9b50-4b9c-a078-46b1d3d16829)
 
+# Settings Module
+![set mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/26aac5a6-a9db-493f-9337-7ee6806b343d)
+
+
 
 
 
