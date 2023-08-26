@@ -100,6 +100,8 @@
 
 # Customer Authentication
 ![cust auth](https://github.com/Deadlegend1321/Bazaar/assets/51445048/e828f47a-a506-4b32-98b8-345455da5833)
+![cust auth](https://github.com/Deadlegend1321/Bazaar/assets/51445048/018fd517-76bf-4331-bc35-3abf443b7270)
+
 
 
 
