@@ -10,6 +10,10 @@
 ## Category
 ![cat mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/c6cc5b31-ded4-4f4b-9c6c-cc41c1e8a5b6)
 
+## Brand
+![brand mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/90900441-cbfa-4257-b942-c18500218cca)
+
+
 
 
 
