@@ -111,6 +111,10 @@
 ## Forgot Password
 ![forg pass](https://github.com/Deadlegend1321/Bazaar/assets/51445048/bf5b09da-272b-4648-a4f3-7ce073efbbb2)
 
+# Cart Module
+![cart](https://github.com/Deadlegend1321/Bazaar/assets/51445048/b52fb5c0-01f3-4cfe-bd1c-70b3b989d13f)
+
+
 
 
 
