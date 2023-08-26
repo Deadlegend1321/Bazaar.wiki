@@ -147,6 +147,10 @@
 ## Order Delete
 ![order del](https://github.com/Deadlegend1321/Bazaar/assets/51445048/c8f7fa52-e6b1-4f95-a9af-696181fec691)
 
+# Checkout Module
+![check mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/2db11f05-bcb3-4d9d-81b5-d8dfb4287afb)
+
+
 
 
 
