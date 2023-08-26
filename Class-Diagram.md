@@ -19,6 +19,10 @@
 ## Pagination for Users
 ![user page](https://github.com/Deadlegend1321/Bazaar/assets/51445048/5cd1dceb-6554-419c-b267-e41d70d4e195)
 
+## Export Users to CSV
+![user csv](https://github.com/Deadlegend1321/Bazaar/assets/51445048/96abdb49-52cd-46d6-ab6b-99018e64da80)
+
+
 
 
 
