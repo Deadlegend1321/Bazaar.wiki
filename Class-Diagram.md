@@ -135,6 +135,10 @@
 ## Set Default Address
 ![address](https://github.com/Deadlegend1321/Bazaar/assets/51445048/13727515-5d66-4d2c-bf26-67ba6e27f51c)
 
+# Order Management Module
+![order man](https://github.com/Deadlegend1321/Bazaar/assets/51445048/6cd02751-32be-43a0-a546-3673465d171b)
+
+
 
 
 
