@@ -162,6 +162,10 @@
 ## Send Order Confirmation E-mail
 ![order conf](https://github.com/Deadlegend1321/Bazaar/assets/51445048/c3c9b10c-1448-4ccd-bd59-97fe755770b3)
 
+## Payment for Checkout Page
+![payment](https://github.com/Deadlegend1321/Bazaar/assets/51445048/50b5ac21-9a56-4d1f-8096-8504235e2086)
+
+
 
 
 
