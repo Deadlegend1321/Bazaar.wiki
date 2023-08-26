@@ -34,6 +34,10 @@
 ## Update Account Details
 ![update acc](https://github.com/Deadlegend1321/Bazaar/assets/51445048/7728a24b-5234-4830-adab-e9bc585e17fa)
 
+# Category Module
+![cat mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/86dcccba-9004-418c-a29a-d5a713f8e739)
+
+
 
 
 
