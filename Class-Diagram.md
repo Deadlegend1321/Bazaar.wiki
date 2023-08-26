@@ -92,6 +92,10 @@
 ## Send Verification Email
 ![ver email](https://github.com/Deadlegend1321/Bazaar/assets/51445048/edad2237-7ef0-44a1-8b4e-e3ee9e509cc3)
 
+## Verify Customer
+![ver acc](https://github.com/Deadlegend1321/Bazaar/assets/51445048/e8b34879-ee2c-48b7-84a7-b0ef5922764e)
+
+
 
 
 
