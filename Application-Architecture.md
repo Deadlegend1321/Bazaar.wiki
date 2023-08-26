@@ -13,4 +13,8 @@
 ## Products Listing
 ![prod app arch](https://github.com/Deadlegend1321/Bazaar/assets/51445048/61e0c28b-ec8d-4572-b75e-14d31998cd9b)
 
+# Settings
+![set app arch](https://github.com/Deadlegend1321/Bazaar/assets/51445048/ee95a3f9-5fea-4a87-b287-b10681feea79)
+
+
 
