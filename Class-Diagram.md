@@ -153,6 +153,10 @@
 ## Update Shopping Cart
 ![up cart](https://github.com/Deadlegend1321/Bazaar/assets/51445048/d2ec0623-5c13-47f4-b46f-26b28887cb66)
 
+## Update Settings
+![up set](https://github.com/Deadlegend1321/Bazaar/assets/51445048/b0683c5b-0e05-4e2d-b8c2-6700af04113c)
+
+
 
 
 
