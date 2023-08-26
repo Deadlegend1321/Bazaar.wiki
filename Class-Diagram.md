@@ -43,6 +43,9 @@
 ## Check Uniqueness of Category
 ![cat uniq](https://github.com/Deadlegend1321/Bazaar/assets/51445048/45882c02-3462-4588-b6f9-a73495492944)
 
+## Categories Listing
+![cat list](https://github.com/Deadlegend1321/Bazaar/assets/51445048/2424367e-67d7-46c8-9441-a56683212780)
+
 # Brand Module
 ![brand mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/ba888b76-f771-48c0-96bf-03a9caf79f17)
 
