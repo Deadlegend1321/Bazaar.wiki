@@ -16,6 +16,10 @@
 ## Product
 ![prod mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/47f10022-b303-4eae-a187-bacbd7f3aab2)
 
+## Product Authentication
+![prod auth](https://github.com/Deadlegend1321/Bazaar/assets/51445048/feacd6b0-cf84-4da4-861a-8f55b4ebeb60)
+
+
 
 
 
