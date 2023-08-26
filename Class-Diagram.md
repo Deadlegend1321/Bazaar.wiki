@@ -144,6 +144,10 @@
 ## Order Detail
 ![order detail](https://github.com/Deadlegend1321/Bazaar/assets/51445048/45304a2a-bb21-4932-ae9a-44a6ca250254)
 
+## Order Delete
+![order del](https://github.com/Deadlegend1321/Bazaar/assets/51445048/c8f7fa52-e6b1-4f95-a9af-696181fec691)
+
+
 
 
 
