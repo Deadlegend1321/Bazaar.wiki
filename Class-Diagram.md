@@ -40,6 +40,10 @@
 ## Category New
 ![cat new](https://github.com/Deadlegend1321/Bazaar/assets/51445048/16d63e50-2bad-4e54-b43b-9996de77e72a)
 
+## Check Uniqueness of Category
+![cat uniq](https://github.com/Deadlegend1321/Bazaar/assets/51445048/45882c02-3462-4588-b6f9-a73495492944)
+
+
 
 
 
