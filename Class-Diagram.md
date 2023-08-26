@@ -64,6 +64,10 @@
 ## Listing Products in Category
 ![prod list](https://github.com/Deadlegend1321/Bazaar/assets/51445048/8b5b5975-c24f-4a15-8a45-f1e39ad16639)
 
+## Product Details
+![prod detail](https://github.com/Deadlegend1321/Bazaar/assets/51445048/2d7a9446-9c25-4cfc-9ac1-574b733df402)
+
+
 
 
 
