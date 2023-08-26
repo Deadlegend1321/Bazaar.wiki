@@ -142,6 +142,7 @@
 
 ## Order Listing
 ![order list](https://github.com/Deadlegend1321/Bazaar/assets/51445048/75d8560a-44cf-43fd-b4c9-7b095b52a9f5)
+![order list](https://github.com/Deadlegend1321/Bazaar/assets/51445048/86e71b1d-943a-48a6-ad0a-7d1fa45470ae)
 
 ## Order Detail
 ![order detail](https://github.com/Deadlegend1321/Bazaar/assets/51445048/45304a2a-bb21-4932-ae9a-44a6ca250254)
