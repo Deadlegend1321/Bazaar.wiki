@@ -79,15 +79,9 @@
 ## Settings for Shopping Application
 ![set web](https://github.com/Deadlegend1321/Bazaar/assets/51445048/4c2fa715-b318-491f-9880-13b31a28f2c1)
 
-
-
-
-
-
-
-
-
-
+## Country and State
+![cd](https://github.com/Deadlegend1321/Bazaar/assets/51445048/bd3d4406-3327-4873-9395-6fbeeaf5aed2)
+![cd](https://github.com/Deadlegend1321/Bazaar/assets/51445048/63c0a1e9-17f4-4042-98c8-9bfd81cd8154)
 
 
 
