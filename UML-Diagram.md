@@ -13,6 +13,10 @@
 ## Brand
 ![brand mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/90900441-cbfa-4257-b942-c18500218cca)
 
+## Product
+![prod mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/47f10022-b303-4eae-a187-bacbd7f3aab2)
+
+
 
 
 
