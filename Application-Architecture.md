@@ -16,5 +16,10 @@
 # Settings
 ![set app arch](https://github.com/Deadlegend1321/Bazaar/assets/51445048/ee95a3f9-5fea-4a87-b287-b10681feea79)
 
+# Customer Registration
+![cust app arch](https://github.com/Deadlegend1321/Bazaar/assets/51445048/dfe6d5fd-0518-41de-ae42-9b967b2f7560)
+
+
+
 
 
