@@ -41,6 +41,10 @@
 ## Shipping Rates
 ![ship](https://github.com/Deadlegend1321/Bazaar/assets/51445048/35f36db5-738a-44c4-82ea-6c1f6e15e926)
 
+## Order Management
+![order man](https://github.com/Deadlegend1321/Bazaar/assets/51445048/72d074dd-7675-4761-87b3-ac8aafab113a)
+
+
 
 
 
