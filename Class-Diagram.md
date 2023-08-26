@@ -52,6 +52,10 @@
 # Product Module
 ![prod mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/e7d21a40-10bf-4f3e-90d3-7bfcd87baa43)
 
+## Product New
+![prod new](https://github.com/Deadlegend1321/Bazaar/assets/51445048/1b4893fe-6834-4f4a-b72a-4fa5bee887ff)
+
+
 
 
 
