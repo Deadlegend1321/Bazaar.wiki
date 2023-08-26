@@ -35,6 +35,10 @@
 ## Customer Authentication
 ![cust auth](https://github.com/Deadlegend1321/Bazaar/assets/51445048/2f5d442b-c5fd-41ae-93bf-a5ed5a46964a)
 
+## Cart
+![cart](https://github.com/Deadlegend1321/Bazaar/assets/51445048/56e34003-3ed0-4644-a4bf-b1ca7e01fa0a)
+
+
 
 
 
