@@ -25,6 +25,10 @@
 ## Export Users to Excel
 ![user xl](https://github.com/Deadlegend1321/Bazaar/assets/51445048/8ecd10bb-6e44-4a3c-a8cd-f7d308e42931)
 
+## Export Users to PDF
+![user pdf](https://github.com/Deadlegend1321/Bazaar/assets/51445048/43e0ffe2-9f91-4cbf-96b9-cc795bcf571f)
+
+
 
 
 
