@@ -156,6 +156,9 @@
 ## Calculate Shipping Cost of a Product
 ![ship cost](https://github.com/Deadlegend1321/Bazaar/assets/51445048/01363b24-bb60-4522-bf4f-f397898de042)
 
+## Updating Order Status
+![order status](https://github.com/Deadlegend1321/Bazaar/assets/51445048/2902d6eb-5497-4bd3-a1dd-57851cf94e05)
+
 # Checkout Module
 ![check mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/2db11f05-bcb3-4d9d-81b5-d8dfb4287afb)
 
