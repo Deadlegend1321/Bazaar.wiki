@@ -1,3 +1,7 @@
 # User Module
 ![user module](https://github.com/Deadlegend1321/Bazaar/assets/51445048/eb523fc4-8762-4a0b-8254-d7bf60954ab9)
 
+## Uniqueness of User's Email
+![user email](https://github.com/Deadlegend1321/Bazaar/assets/51445048/c6ae63dc-0776-4a66-8ee2-34e332ae16f1)
+
+
