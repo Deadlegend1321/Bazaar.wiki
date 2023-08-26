@@ -132,6 +132,10 @@
 # Address List Module
 ![address](https://github.com/Deadlegend1321/Bazaar/assets/51445048/bbe2ae4b-5b18-4c53-9cd8-604694006669)
 
+## Set Default Address
+![address](https://github.com/Deadlegend1321/Bazaar/assets/51445048/13727515-5d66-4d2c-bf26-67ba6e27f51c)
+
+
 
 
 
