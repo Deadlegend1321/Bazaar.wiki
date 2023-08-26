@@ -159,6 +159,10 @@
 ## Place Order with Cash On Delivery
 ![cod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/324ef424-705c-49e4-b016-0b043c03d6d0)
 
+## Send Order Confirmation E-mail
+![order conf](https://github.com/Deadlegend1321/Bazaar/assets/51445048/c3c9b10c-1448-4ccd-bd59-97fe755770b3)
+
+
 
 
 
