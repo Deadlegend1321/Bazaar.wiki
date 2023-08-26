@@ -120,6 +120,10 @@
 ## View Cart
 ![view cart](https://github.com/Deadlegend1321/Bazaar/assets/51445048/84e1c74d-05b2-4fbd-939b-c04b23eed589)
 
+## Update Product Quantity in Cart
+![up cart](https://github.com/Deadlegend1321/Bazaar/assets/51445048/4aa40f22-8b45-415e-b2c7-c41c2685f0b3)
+
+
 
 
 
