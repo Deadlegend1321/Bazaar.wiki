@@ -7,5 +7,9 @@
 ## User Update
 ![user update](https://github.com/Deadlegend1321/Bazaar/assets/51445048/24617241-a5d5-4873-8f82-c49789764f6b)
 
+## User Delete
+![user delete](https://github.com/Deadlegend1321/Bazaar/assets/51445048/de67a0f8-916f-431e-9ee6-c8c4c203f0b6)
+
+
 
 
