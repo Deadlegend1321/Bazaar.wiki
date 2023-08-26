@@ -32,6 +32,10 @@
 ## Customer Management
 ![cust man](https://github.com/Deadlegend1321/Bazaar/assets/51445048/c4a45385-65c2-4be6-9595-1fd8fe2a1f71)
 
+## Customer Authentication
+![cust auth](https://github.com/Deadlegend1321/Bazaar/assets/51445048/2f5d442b-c5fd-41ae-93bf-a5ed5a46964a)
+
+
 
 
 
