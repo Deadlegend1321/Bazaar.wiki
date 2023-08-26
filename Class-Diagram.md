@@ -161,6 +161,9 @@
 ## Updating Order Status
 ![order status](https://github.com/Deadlegend1321/Bazaar/assets/51445048/2902d6eb-5497-4bd3-a1dd-57851cf94e05)
 
+## Return Order
+![ret order](https://github.com/Deadlegend1321/Bazaar/assets/51445048/e65f8f0b-c9a3-48c1-9ba3-ed55a5b09043)
+
 # Checkout Module
 ![check mod](https://github.com/Deadlegend1321/Bazaar/assets/51445048/2db11f05-bcb3-4d9d-81b5-d8dfb4287afb)
 
